@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "telegram-bridge": {
+      "command": "uv",
+      "args": ["run", "--directory", "/path/to/telegram-bridge", "telegram-bridge"],
+      "env": {
+        "TELEGRAM_BOT_TOKEN": "your-bot-token-here",
+        "TELEGRAM_CHAT_ID": "your-chat-id-here",
+        "TIMEOUT_MINUTES": "5",
+        "TELEGRAM_BRIDGE_PORT": "19876"
+      }
+    }
+  }
+}

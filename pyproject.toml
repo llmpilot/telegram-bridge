@@ -1,0 +1,27 @@
+[project]
+name = "telegram-bridge"
+version = "1.0.0"
+description = "MCP server that bridges Claude Code to Telegram for human-in-the-loop interactions"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+keywords = ["mcp", "telegram", "claude", "bridge", "human-in-the-loop"]
+dependencies = [
+    "fastmcp>=2.0.0",
+    "python-telegram-bot>=21.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/llmpilot/telegram-bridge"
+Repository = "https://github.com/llmpilot/telegram-bridge"
+
+[project.scripts]
+telegram-bridge = "telegram_bridge.server:main"
+telegram-bridge-daemon = "telegram_bridge.daemon:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/telegram_bridge"]
